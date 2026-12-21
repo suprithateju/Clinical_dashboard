@@ -111,5 +111,5 @@ curl -X POST http://127.0.0.1:5000/api/v1/intervene \
 └── hospital_readmissions.csv     # Synthetic dataset
 ```
 
-The repository also contains separate e-commerce, churn, fraud and Uber analytics exercises.
+
 
